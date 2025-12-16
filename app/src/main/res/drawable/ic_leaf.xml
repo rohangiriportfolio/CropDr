@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+        <!-- Leaf body -->
+        <group
+            android:pivotX="0"
+            android:pivotY="0"
+            android:scaleX="0.9"
+            android:scaleY="0.9"
+            android:translateX="0"
+            android:translateY="0">
+            <path
+                android:fillColor="@android:color/transparent"
+                android:strokeColor="#12A54A"
+                android:strokeWidth="2"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:pathData="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+
+            <!-- Leaf vein -->
+            <path
+                android:fillColor="@android:color/transparent"
+                android:strokeColor="#12A54A"
+                android:strokeWidth="2"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:pathData="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+
+            <!-- Leaf vein -->
+
+            <path
+                android:fillColor="@android:color/transparent"
+                android:strokeColor="#12A54A"
+                android:strokeWidth="2"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:pathData="M1.5 21 C8 20 8 16 6 18" />
+
+
+
+        </group>
+
+
+
+        <!-- Smaller magnifying glass, overlapping the leaf -->
+        <group
+            android:pivotX="14"
+            android:pivotY="22"
+            android:scaleX="0.6"
+            android:scaleY="0.6"
+            android:translateX="4"
+            android:translateY="1">
+
+            <!-- Handle -->
+            <path
+                android:fillColor="@android:color/transparent"
+                android:strokeColor="#12A54A"
+                android:strokeWidth="3"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:pathData="M21 21L16.66 16.66" />
+
+            <!-- Circle -->
+            <path
+                android:fillColor="@android:color/transparent"
+                android:strokeColor="#12A54A"
+                android:strokeWidth="3"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:pathData="M11 19a8 8 0 1 0 0 -16 8 8 0 0 0 0 16" />
+        </group>
+
+
+</vector>
+

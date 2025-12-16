@@ -1,0 +1,15 @@
+Alternaria_D
+Botrytis Leaf Blight
+Bulb Rot
+Bulb_blight-D
+Caterpillar-P
+Downy mildew
+Fusarium-D
+Healthy leaves
+Iris yellow virus_augment
+Purple blotch
+Rust
+Virosis-D
+Xanthomonas Leaf Blight
+onion1
+stemphylium Leaf Blight

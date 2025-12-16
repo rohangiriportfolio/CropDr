@@ -1,0 +1,5 @@
+Bacterial Leaf Spot
+Downy Mildew
+Healthy Leaf
+Mosaic Disease
+Powdery_Mildew

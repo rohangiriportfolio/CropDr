@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="25dp"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="16dp"
+    app:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Green top bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="#12A54A"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="20dp">
+
+            <TextView
+                android:id="@+id/tvGuideTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome to CropDr."
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Body with light green background -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:background="#F2FBF6">
+
+            <!-- Icon circle + leaf (you can replace with real icon) -->
+            <LinearLayout
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_gravity="center_horizontal"
+                android:background="@drawable/border"
+                android:backgroundTint="#FFFFFF"
+                android:gravity="center"
+                android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/imgGuideIcon"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/ic_leaf"
+                android:tint="#12A54A"/>
+        </LinearLayout>
+
+        <!-- Step title -->
+        <TextView
+            android:id="@+id/tvGuideStepTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to CropDr."
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#123325"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Step description -->
+        <TextView
+            android:id="@+id/tvGuideStepDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This quick guide will show you how to capture, confirm and diagnose your crop images."
+            android:textSize="15sp"
+            android:textColor="#7C8B86"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Dots indicator -->
+        <LinearLayout
+            android:id="@+id/guideDots"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <!-- 5 dots, first active -->
+            <View
+                android:id="@+id/dot1"
+                android:layout_width="16dp"
+                android:layout_height="8dp"
+                android:background="@drawable/guide_dot_active"
+                android:layout_marginHorizontal="3dp" />
+
+            <View
+                android:id="@+id/dot2"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="@drawable/guide_dot_inactive"
+                android:layout_marginHorizontal="3dp" />
+
+            <View
+                android:id="@+id/dot3"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="@drawable/guide_dot_inactive"
+                android:layout_marginHorizontal="3dp" />
+
+            <View
+                android:id="@+id/dot4"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="@drawable/guide_dot_inactive"
+                android:layout_marginHorizontal="3dp" />
+
+            <View
+                android:id="@+id/dot5"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="@drawable/guide_dot_inactive"
+                android:layout_marginHorizontal="3dp" />
+        </LinearLayout>
+
+        <!-- Bottom buttons row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="8dp">
+
+                <!-- Skip (left aligned, text only) -->
+                <TextView
+                    android:id="@+id/btnSkip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:text="Skip"
+                    android:textColor="#7C8B86"
+                    android:textSize="15sp"
+                    android:layout_marginEnd="15dp"
+                    android:gravity="center" />
+
+            <!-- Back button -->
+            <Button
+                android:id="@+id/btnBack"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:minWidth="0dp"
+                android:text="◀ Back"
+                android:textColor="#12A54A"
+                android:textSize="14sp"
+                android:background="@drawable/border"
+                android:backgroundTint="#D9FFE6"
+                android:layout_marginTop="3dp"
+                android:layout_marginBottom="3dp"
+                android:layout_marginStart="3dp"
+                android:layout_marginEnd="7dp" />
+
+            <!-- Next button -->
+            <Button
+                android:id="@+id/btnNext"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:minWidth="0dp"
+                android:text="Next ▶"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/border"
+                android:backgroundTint="#12A54A"
+                android:layout_marginTop="3dp"
+                android:layout_marginBottom="3dp"
+                android:layout_marginStart="7dp"
+                android:layout_marginEnd="3dp"
+                android:textSize="14sp" />
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
+    </androidx.cardview.widget.CardView>
